@@ -8,8 +8,8 @@ This page will examine the process of getting the required infrastructure setup 
 
 ## Setup
 ### Terraform Cloud
-Terraform Cloud is used for deploying code and infrastructure. The Terraform Cloud keeps track of our TFState file and also provides a way to destroy infrastructure. See this [page](https://learn.hashicorp.com/tutorials/terraform/github-actions) for the official documentation on perfroming this setup or just follow the project specific settings below
-1. Navigate to [the Terraform Cloud New Account page](https://app.terraform.io/signup/account) to setup an account with your student number
+Terraform Cloud is used for deploying code and infrastructure. The Terraform Cloud keeps track of the TFState file and also provides a way to destroy infrastructure. See this [page](https://learn.hashicorp.com/tutorials/terraform/github-actions) for the official documentation on perfroming this setup or just follow the project specific settings below
+1. Navigate to [the Terraform Cloud New Account page](https://app.terraform.io/signup/account) to setup an account with astudent number
 2. When you login to Terraform Cloud - select Start from Scratch
 3. Create an organization called dissertation- its important that the organization name is this as it is preconfigured in the terraform files
 4. For Choose Workflow, select API-driven Workflow
